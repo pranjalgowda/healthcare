@@ -5,7 +5,7 @@
 ## The Problem
 Neurodegenerative diseases, such as Parkinson's Disease, are often diagnosed years after the onset of physiological changes. Early detection is critical for effective symptom management, but clinical voice analysis is often expensive, inaccessible, and requires specialized hardware. 
 
-## 🚀 Our Solution
+## Our Solution
 **NeuroVoice** is a secure, patient-facing web application that democratizes clinical-grade acoustic analysis. By simply recording a 5-second sustained vowel sound ("Ahhh") into any standard microphone, our machine learning pipeline extracts vocal micro-tremors and frequency perturbations to identify signs of Hypokinetic Dysarthria (Parkinsonian speech patterns).
 
 ## Key Features
